@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="128" viewBox="0 0 720 128" role="img" aria-labelledby="titre description">
+  <title id="titre">Détection des anomalies cliniques</title>
+  <desc id="description">Les données des experts donnent les bornes et les catégories par variable. Le détecteur compare les données du LLM à cette référence et vérifie leur cohérence. Le rapport liste les cellules à vérifier.</desc>
+  <defs>
+    <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="720" height="128" rx="8" fill="#fff"/>
+  <g fill="none" stroke="#555" stroke-width="1.8" marker-end="url(#fleche)">
+    <path d="M158 33H181"/>
+    <path d="M352 33H364V51H382"/>
+    <path d="M158 95H364V77H382"/>
+    <path d="M547 64H569"/>
+  </g>
+  <g fill="#fff" stroke="#555" stroke-width="1.5">
+    <rect x="3" y="6" width="154" height="54" rx="8"/>
+    <rect x="3" y="68" width="154" height="54" rx="8"/>
+    <rect x="183" y="6" width="168" height="54" rx="8"/>
+    <rect x="384" y="32" width="162" height="64" rx="8"/>
+    <rect x="571" y="37" width="146" height="54" rx="8"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle">
+    <g font-size="15" font-weight="bold">
+      <text x="80" y="29">Données des experts</text>
+      <text x="80" y="91">Données du LLM</text>
+      <text x="267" y="23">Profil de référence</text>
+      <text x="465" y="53">Détecteur</text>
+      <text x="644" y="60">Rapport</text>
+    </g>
+    <g font-size="13">
+      <text x="80" y="47">Référence</text>
+      <text x="80" y="109">Données à vérifier</text>
+      <text x="267" y="39">Min, max ou catégories</text>
+      <text x="267" y="54">par variable</text>
+      <text x="465" y="71">Règles statistiques</text>
+      <text x="465" y="87">et de cohérence</text>
+      <text x="644" y="78">Cellules à vérifier</text>
+    </g>
+  </g>
+</svg>
